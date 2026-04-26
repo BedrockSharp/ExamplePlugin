@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PackageId>ExamplePlugin</PackageId>
+    <Description>Example plugin for QuantumMC</Description>
+    <Authors>xRookieFight</Authors>
+    <PackageTags>Plugin;Example;QuantumMC</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/BedrockSharp/QuantumMC</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="QuantumMC" Version="0.0.1-alpha3" />
+  </ItemGroup>
+
+</Project>
